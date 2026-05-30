@@ -112,34 +112,6 @@ docker run -p 8080:8080 safeguard-app
 
 ---
 
-# 🛠️ Local Development Setup
-
-### **1. Clone the Repository**
-
-
-git clone https://github.com/pari8430/Safeguard-real-time-women-safety-App.git
-
-cd Safeguard-real-time-women-safety-App
-
-
-### **2. Configure MySQL (`application.properties`)**
-
-
-spring.datasource.url=jdbc:mysql://localhost:3306/safeguard
-spring.datasource.username=root
-spring.datasource.password=yourpassword
-
-
-### **3. Run the application**
-
-
-./mvnw spring-boot:run
-
-
-Swagger will open at:  
-👉 http://localhost:8080/swagger-ui/index.html
-
----
 
 # 🌐 Deployment (Render Cloud)
 
